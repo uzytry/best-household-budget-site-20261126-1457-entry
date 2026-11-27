@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DompetKeluarga — Perencana Anggaran Rumah Tangga</title>
+  <meta name="description" content="DompetKeluarga: atur pemasukan, kategori belanja, mode hemat, dan rencana 50/30/20 untuk satu keluarga. Jalan offline, data tersimpan di perangkatmu sendiri." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span class="brand-name">DompetKeluarga</span>
+      </a>
+      <nav aria-label="Halaman utama">
+        <a class="nav-link" href="#/">Ringkasan</a>
+        <a class="nav-link" href="#/kategori">Kategori</a>
+        <a class="nav-link" href="#/hemat">Mode Hemat</a>
+        <a class="nav-link" href="#/rencana">Rencana 50/30/20</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="view" class="wrap"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>DompetKeluarga</strong> — perencana anggaran rumah tangga. Semua angka tersimpan
+      di perambanmu sendiri (localStorage); tidak ada data yang dikirim ke mana pun.</p>
+      <p>Contoh awal memakai keluarga berpendapatan Rp8.000.000 per bulan. Ubah sesukamu —
+      situs ini alatmu, bukan nasihat keuangan.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
